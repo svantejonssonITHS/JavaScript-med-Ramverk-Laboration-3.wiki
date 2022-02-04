@@ -12,3 +12,4 @@
 7. Som en användare vill jag kunna lägga till flera av samma produkt i varukorgen så att smidigt kunna köpa flera.
 8. Som en användare vill jag ha en profil där jag kan spara personuppgifter så att jag inte behöver skriva in dem vid varje beställning.
 9. Som en användare vill jag kunna söka efter produkter för att lätt hitta det jag vill ha.
+10. Som en användare vill jag kunna se att betalningen är klar när jag gjort min beställning.
