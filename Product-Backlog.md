@@ -12,4 +12,4 @@
 8. Som en användare vill jag ha en profil där jag kan spara personuppgifter så att jag inte behöver skriva in dem vid varje beställning.
 9. Som en användare vill jag kunna söka efter produkter för att lätt hitta det jag vill ha.
 10. Som en användare vill jag kunna se att betalningen är klar när jag gjort min beställning.
-11. Som en användare vill jag få någon response när något ändras i kundvagnen
+11. Som en användare vill jag få någon response när något ändras i kundvagnen.
