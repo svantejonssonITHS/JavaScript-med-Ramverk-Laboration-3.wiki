@@ -13,3 +13,4 @@
 9. Som en användare vill jag kunna söka efter produkter för att lätt hitta det jag vill ha.
 10. Som en användare vill jag kunna se att betalningen är klar när jag gjort min beställning.
 11. Som en användare vill jag få någon response när något ändras i kundvagnen.
+12. Som en användare vill jag kunna hitta info om hur jag ska kontakta sidan.
